@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cactus Jack Records | Travis Scott</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0a0a0a;
+            color: #fff;
+            min-height: 100vh;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #1a3a1a 0%, #0a0a0a 50%, #2d1a1a 100%);
+            padding: 80px 20px;
+            text-align: center;
+            border-bottom: 3px solid #228B22;
+        }
+        
+        .logo {
+            font-size: 72px;
+            font-weight: 900;
+            letter-spacing: 8px;
+            background: linear-gradient(180deg, #228B22 0%, #1a5c1a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+        
+        .tagline {
+            font-size: 18px;
+            color: #4a9a4a;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+        
+        .founder-section {
+            max-width: 900px;
+            margin: -50px auto 40px;
+            padding: 30px;
+            background: rgba(34, 139, 34, 0.1);
+            border: 1px solid #228B22;
+            border-radius: 10px;
+        }
+        
+        .founder-section h2 {
+            color: #228B22;
+            margin-bottom: 15px;
+            font-size: 28px;
+        }
+        
+        .spotify-btn {
+            display: inline-block;
+            background: #1DB954;
+            color: #fff;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 15px;
+        }
+        
+        .spotify-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(29, 185, 84, 0.4);
+        }
+        
+        .section {
+            max-width: 1100px;
+            margin: 0 auto 50px;
+            padding: 0 20px;
+        }
+        
+        .section h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #228B22;
+        }
+        
+        .artists-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        .artist-card {
+            background: linear-gradient(145deg, #151515 0%, #0d0d0d 100%);
+            border: 1px solid #222;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+        
+        .artist-card:hover {
+            transform: translateY(-5px);
+            border-color: #228B22;
+        }
+        
+        .artist-card h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+        
+        .artist-card .role {
+            color: #228B22;
+            font-size: 14px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .artist-card p {
+            color: #888;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        
+        .discography {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .album-tag {
+            background: rgba(34, 139, 34, 0.2);
+            color: #4a9a4a;
+            padding: 5px 12px;
+            border-radius: 5px;
+            font-size: 12px;
+        }
+        
+        .footer {
+            background: #050505;
+            padding: 40px 20px;
+            text-align: center;
+            border-top: 1px solid #222;
+        }
+        
+        .footer p {
+            color: #555;
+            font-size: 14px;
+        }
+        
+        .social-links {
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            color: #228B22;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        
+        .social-links a:hover {
+            color: #4a9a4a;
+        }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="logo"> <font face="arial">CACTUS JACK</font></div>
+        <p class="tagline">Since 2017</p>
+    <img src="https://i.pinimg.com/736x/6a/7f/9d/6a7f9d25e678350d46992baf4467fc3e.jpg" width="180" height="220">
+    </div>
+    
+    <div class="founder-section">
+        <h2>Travis Scott</h2>
+        <p>Founded in March 2017, Cactus Jack Records is an American independent record label based in Houston, Texas. Created to provide creative control and opportunities for emerging artists, the label has become a powerhouse in hip-hop, trap, and R&amp;B. Has worked with nmerous legends such as Kanye West, Kendrick Lamar, etc. </p>
+        <a href="https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY" target="_blank" class="spotify-btn">
+            Listen on Spotify
+        </a>
+    </div>
+    
+    <div class="section">
+        <h2>Artists</h2>
+        <div class="artists-grid">
+            <div class="artist-card">
+                <h3>Travis Scott</h3>
+                <p class="role">Founder</p>
+                <p>Grammy-nominated rapper, singer, and producer from Houston. Known for psychedelic trap sound and sold-out Astroworld tours.</p>
+                <div class="discography">
+                    <span class="album-tag">ASTROWORLD</span>
+                    <span class="album-tag">UTOPIA</span>
+                    <span class="album-tag"> Birds In the Trap Sing Mcknight</span>
+                    <span class="album-tag"> Rodeo</span>
+                    <span class="album-tag">Days Before Rodeo </span>
+                    <span class="album-tag"> Owl Pharoah</span>
+                </div>
+                <a href="https://open.spotify.com/artist/0Y5tJX1MX5BmV5JlqnA65m" target="_blank" class="spotify-btn">Spotify</a>
+            </div>
+            
+            <div class="artist-card">
+                <h3>Don Toliver</h3>
+                <p class="role">Signed 2018</p>
+                <p>Houston singer/rapper known for melodic R&amp;B-infused trap. Breakthrough on Travis Scott's "Can't Say".</p>
+                <div class="discography">
+                    <span class="album-tag">Heaven or Hell</span>
+                    <span class="album-tag">Life of a DON</span>
+                    <span class="album-tag">Love Sick</span>
+                    <span class="album-tag">Hardstone Psycho</span>
+                </div>
+                <a href="https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs" target="_blank" class="spotify-btn">Spotify</a>
+            </div>
+            
+            <div class="artist-card">
+                <h3>Sheck Wes</h3>
+                <p class="role">Signed 2018</p>
+                <p>Known for high-energy, punk-rap fusion style. Viral hit "Mo Bamba" became a cult classic.</p>
+                <div class="discography">
+                    <span class="album-tag">MUDBOY</span>
+                </div>
+                <a href="https://open.spotify.com/artist/2RDOrhPqAM4jzTRCEb19qX" target="_blank" class="spotify-btn">Spotify</a>
+            </div>
+            
+            <div class="artist-card">
+                <h3>SoFaygo</h3>
+                <p class="role">Signed 2021</p>
+                <p>Atlanta rapper blending melodic rap, rage, and hyperpop. Viral single "Knock Knock" reached platinum.</p>
+                <div class="discography">
+                    <span class="album-tag">Pink Heartz</span>
+                    <span class="album-tag">Angelic 7</span>
+                    <span class="album-tag">MANIA</span>
+                </div>
+                <a href="https://open.spotify.com/artist/2SJhf6rTOU53g8yBdAjPby" target="_blank" class="spotify-btn">Spotify</a>
+            </div>
+            
+            <div class="artist-card">
+                <h3>Chase B</h3>
+                <p class="role">DJ / Producer</p>
+                <p>Label DJ and producer. Key collaborator on JackBoys projects and Travis Scott's discography.</p>
+                <div class="discography">
+                    <span class="album-tag"> Be Very Afraid Vol. 1</span>
+                    <span class="album-tag">JACKBOYS</span>
+                    <span class="album-tag">JACKBOYS 2</span>
+                </div>
+                <a href="https://open.spotify.com/artist/2cMVIRpseAO7fJAxNfg6rD?si=tT7WBmrKQDmI7nM8ilb5_w" target="_blank" class="spotify-btn"> Spotify</a>
+            </div>
+            
+            <div class="artist-card">
+                <h3>Luxury Tax 50</h3>
+                <p class="role">Producer / Artist</p>
+                <p>Producer and artist signed in 2019. Contributed to JackBoys and various Travis Scott tracks.</p>
+                <div class="discography">
+                    <span class="album-tag">JACKBOYS</span>
+                    <span class="album-tag">JACKBOYS 2</span>
+                </div>
+
+            </div>
+            
+            <div class="artist-card">
+                <h3>Wallie the Sensei</h3>
+                <p class="role">Signed 2025</p>
+                <p>West Coast artist featured on Kendrick Lamar's "Dodger Blue" (GNX). Newest Cactus Jack signee.</p>
+                <div class="discography">
+                    <span class="album-tag">JACKBOYS 2</span>
+                </div>
+                <a href="https://music.apple.com/ca/artist/wallie-the-sensei/1481166972" target="_blank" class="spotify-btn"> Spotify</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>JACKBOYS Compilations</h2>
+        <div class="artists-grid">
+            <div class="artist-card">
+                <h3>JACKBOYS (2019)</h3>
+                <p>Debut collaborative compilation album featuring Travis Scott, Sheck Wes, Don Toliver, and Chase B. Debuted at #1 on Billboard 200. Featured artists such as Pop Smoke, Quavo, and Rosalia.</p>
+                <a href="https://open.spotify.com/album/1Sf8GsXG32t0jNrX11xqWx?si=JP7zgDOARJ-WJ9RLeekKrQ" target="_blank" class="spotify-btn">Stream</a>
+            </div>
+            
+            <div class="artist-card">
+                <h3>JACKBOYS 2 (2025)</h3>
+                <p>Sequel compilation with expanded roster including Wallie the Sensei. Features guest artists like Playboi Carti, GloRilla, and Yeat. Debuted at #1.</p>
+                <a href="https://open.spotify.com/album/32lGAqeVkdJxEj2iv2Q01B?si=SIKpgpweSB2RHUdF4OloPA" target="_blank" class="spotify-btn">Stream</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <p>© 2025 Cactus Jack Records. All Rights Reserved.</p>
+        <div class="social-links">
+            <a href="https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY" target="_blank">Spotify</a>
+            <a href="https://www.instagram.com/cactusjack" target="_blank">Instagram</a>
+            <a href="https://twitter.com/cactusjack" target="_blank">Twitter</a>
+        </div>
+        <img src="https://www.billboard.com/wp-content/uploads/2025/07/jackboys-travis-scott-2025-billboard-1548.jpg" width="300" height="200">
+    </div>
+
+</body></html>
